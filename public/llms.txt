@@ -1,0 +1,28 @@
+# Pinoy Appraiser
+
+> The premier Philippine Real Estate Appraisal platform supervised by a PRC Licensed Appraiser.
+
+## Overview
+Pinoy Appraiser is an AI-powered Single Page Application (SPA) designed to provide estimated market values for real estate properties in the Philippines. It utilizes Large Language Models (LLMs) via the Google Gemini API to analyze location data, property type, and size to generate price ranges, market analysis, and historical trends.
+
+## Core Capabilities
+- **AI Valuation**: Generates instant property value estimates based on specific user inputs (City, Barangay, Street, Floor Area, Type).
+- **Market Intelligence**: Aggregates recent real estate news and provides price heatmaps for major business districts.
+- **Professional Connection**: facilitating contact with PRC Licensed Real Estate Appraisers for official purposes.
+
+## Site Structure
+- **Home**: Main valuation calculator interface.
+- **Modals/Overlays**: 
+  - Market Trends (News)
+  - Price Heatmaps
+  - Professional Appraisal Request
+  - Legal & Privacy Policies
+
+## Technical Stack
+- **Frontend**: React 19, Vite, TailwindCSS
+- **AI Provider**: Google GenAI SDK (Gemini 3 Flash)
+- **Visualization**: Recharts
+
+## URLs
+- **Main Application**: https://pinoyappraiser.com/
+- **Sitemap**: https://pinoyappraiser.com/sitemap.xml
